@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ADB Tool — Manage Android over USB or Wi-Fi</title>
+  <link rel="icon" type="image/png" href="assets/adbtool.png" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a class="brand" href="#">
+        <img src="assets/adbtool.png" alt="ADB Tool" class="brand-icon" />
+        <span class="brand-name">ADB Tool</span>
+      </a>
+      <nav class="topbar-actions">
+        <a
+          class="btn-text"
+          href="https://github.com/byry2535/ADB-Tool"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          GitHub
+        </a>
+        <button
+          id="theme-toggle"
+          class="theme-pill"
+          type="button"
+          role="switch"
+          aria-checked="true"
+          aria-label="Toggle dark or light mode"
+          title="Toggle dark or light mode"
+        >
+          <span class="theme-pill-icon" id="theme-icon" aria-hidden="true">🌙</span>
+          <span class="theme-pill-label" id="theme-label">Dark</span>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <img src="assets/adbtool.png" alt="ADB Tool Logo" class="hero-icon" />
+      <h1>ADB Tool</h1>
+      <p class="subtitle">
+        A minimal desktop utility built with Python, Flet, and Android Debug Bridge (ADB)
+        for inspecting, controlling, and managing Android devices over USB or Wireless debugging.
+      </p>
+
+      <div class="cta-row">
+        <a
+          class="btn btn-primary"
+          href="https://github.com/byry2535/ADB-Tool/releases/latest"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          Download for Windows
+        </a>
+        <a
+          class="btn btn-outlined"
+          href="https://github.com/byry2535/ADB-Tool"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          View Repository
+        </a>
+      </div>
+
+      <p class="meta">Windows 10 / 11 · Portable bundle · Includes ADB binaries</p>
+    </section>
+
+    <section class="features">
+      <div class="card">
+        <h3>Connection Manager</h3>
+        <p>Connect over USB with live status badges, or pair and connect wirelessly in seconds.</p>
+      </div>
+      <div class="card">
+        <h3>Dashboard</h3>
+        <p>View battery health, charging source, storage, RAM, display specs, CPU/GPU, and OS telemetry at a glance.</p>
+      </div>
+      <div class="card">
+        <h3>Control Center</h3>
+        <p>Quick toggles for Wi-Fi, Bluetooth, grayscale, vibration, brightness, volume, and media/power shortcuts.</p>
+      </div>
+      <div class="card">
+        <h3>Power Tools</h3>
+        <p>Browse and manage app packages, tweak animation scales, override resolution/DPI, and stream live logcat.</p>
+      </div>
+    </section>
+
+    <section class="previews">
+      <h2>Previews</h2>
+      <div class="preview-tabs" role="tablist">
+        <button class="tab active" data-img="assets/Dashboard.png" data-alt="Dashboard preview">Dashboard</button>
+        <button class="tab" data-img="assets/Tools.png" data-alt="Tools preview">Tools</button>
+        <button class="tab" data-img="assets/Control%20Center.png" data-alt="Control Center preview">Control Center</button>
+        <button class="tab" data-img="assets/Wired%20Connection.png" data-alt="Wired Connection preview">Wired</button>
+        <button class="tab" data-img="assets/Wireless%20Connection.png" data-alt="Wireless Debugging preview">Wireless</button>
+      </div>
+      <div class="preview-frame">
+        <img id="preview-image" src="assets/Dashboard.png" alt="Dashboard preview" />
+      </div>
+    </section>
+
+    <section class="install-note card">
+      <h3>Quick Start</h3>
+      <ol>
+        <li>Download the latest <code>ADB-Tool-win64.zip</code> from <a href="https://github.com/byry2535/ADB-Tool/releases/latest" target="_blank" rel="noopener noreferrer">GitHub Releases</a>.</li>
+        <li>Extract the archive to any folder.</li>
+        <li>Run <code>ADB Tool.exe</code> — no Python or ADB setup required.</li>
+      </ol>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <span>Built by <a href="https://github.com/byry2535" target="_blank" rel="noopener noreferrer">Byry</a></span>
+      <span class="quote">“There's so much you can do in a tiny piece of brick.”</span>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
